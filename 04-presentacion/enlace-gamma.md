@@ -1,6 +1,6 @@
 # Presentación en Gamma
 
-- **Enlace público de Gamma:**
+- **Enlace público de Gamma:*[[ENLACE](https://gamma.app/docs/Costos-y-rentabilidad-de-la-temporada-foo0mubswils4lk)]*
 
 ## Estructura obligatoria (5 láminas)
 1. Portada (módulo, nombre, tecnicatura)
