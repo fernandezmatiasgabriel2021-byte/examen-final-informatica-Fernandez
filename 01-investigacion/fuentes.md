@@ -6,7 +6,7 @@
 
 ## Búsqueda 1
 - **Pregunta que hice:*Punto de equilibrio y margen de contribución aplicados a un alojamiento*
-- **Dato obtenido:*# Informe: punto de equilibrio y margen de contribución del paquete "Selva 3 días / 2 noches"
+- **Dato obtenido:punto de equilibrio y margen de contribución del paquete "Selva 3 días / 2 noches"
 
 ## 1. Objetivo
 
@@ -74,7 +74,7 @@ El lanzamiento es rentable con la ocupación esperada del 45%. El equilibrio est
 
 ## Búsqueda 2
 - **Pregunta que hice:*Ocupación y tarifas de referencia de alojamientos turísticos en la zona de Puerto Iguazú*
-- **Dato obtenido:*# Informe: ocupación y tarifas de referencia en Puerto Iguazú
+- **Dato obtenido:ocupación y tarifas de referencia en Puerto Iguazú
 
 ## 1. Ocupación hotelera
 
@@ -121,7 +121,7 @@ Hoteles.com listaba, con fecha 9 de diciembre de 2026, cabañas en Puerto Iguaz�
 
 ## Búsqueda 3
 - **Pregunta que hice:*Indicadores de gestión hotelera (ocupación, tarifa promedio e ingreso por habitación disponible)*
-- **Dato obtenido:*# Informe: indicadores de gestión del Ecolodge Arroyo Verde
+- **Dato obtenido:indicadores de gestión del Ecolodge Arroyo Verde
 
 ## 1. Indicadores y fórmulas
 
